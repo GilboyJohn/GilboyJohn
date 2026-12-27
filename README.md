@@ -1,6 +1,24 @@
-# Hi, I’m Gilbert!
+<h1 align="center">Hi, I’m Gilbert!</h1>
 
-I organize [TEDxLanang Ave](https://tedxlanang.com/volunteers/) in Davao City, Philippines. I build software for event crews and work in video production and editing.
+<p align="center"><strong>I build tools for event crews and video editors in Davao City, Philippines.</strong></p>
+<p align="center"><a href="#video-tools">Video tools</a> · <a href="#community-projects">Community projects</a> · <a href="#pull-requests-ive-submitted">My contributions</a> · <a href="https://github.com/GilboyJohn/GilboyJohn/blob/main/CONTRIBUTING.md">Suggest a correction</a></p>
+
+I organize [TEDxLanang Ave](https://tedxlanang.com/volunteers/) and work in video production and editing.
+
+## Video tools
+
+[CoreCut](https://github.com/GilboyJohn/CoreCut) is a desktop video editor. Arrange clips on the timeline, adjust the picture and preview the result.
+
+<p align="center"><a href="https://github.com/GilboyJohn/CoreCut"><img src="https://raw.githubusercontent.com/GilboyJohn/CoreCut/main/assets/editor.jpg" width="1000" alt="CoreCut shows footage on the timeline, a video preview and controls for adjusting the selected clip."></a><br><sub>CoreCut keeps the preview and timeline visible while you adjust a shot.</sub></p>
+
+[Openflix](https://github.com/GilboyJohn/Openflix) brings videos from several drives into a single library you can browse from another screen.
+
+<details>
+<summary>See the Openflix library</summary>
+
+<p align="center"><a href="https://github.com/GilboyJohn/Openflix"><img src="https://raw.githubusercontent.com/GilboyJohn/Openflix/main/docs/preview.jpg" width="800" alt="The Openflix home screen highlights Sage Valley above a row of illustrated sample movies."></a><br><sub>Choose a title from the sample library to open its details or start playback.</sub></p>
+
+</details>
 
 ## What I’m building
 
@@ -20,6 +38,8 @@ I organize [TEDxLanang Ave](https://tedxlanang.com/volunteers/) in Davao City, P
 - [Daloy](https://github.com/GilboyJohn/blood-donor-network) helps teams coordinate blood drives and track requests by facility.
 - [Himbing](https://github.com/GilboyJohn/cemetery-map) helps visitors find a burial plot by name and follow directions from the gate.
 - [Chapterdesk](https://github.com/GilboyJohn/jci-local-os) brings a local chapter’s projects, finances, and membership records together.
+
+Want to help? Start with the project's contribution guide. A short example of a confusing step or a bug you can repeat is a useful first contribution. Use fictional records and keep private data out of screenshots.
 
 ## Let’s compare notes
 

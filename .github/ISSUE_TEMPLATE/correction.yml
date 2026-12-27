@@ -1,0 +1,19 @@
+name: Profile correction
+description: Report an outdated project link, image or description.
+title: "[Profile] "
+body:
+  - type: markdown
+    attributes:
+      value: Use public references only. Report software issues in the respective project.
+  - type: textarea
+    id: location
+    attributes:
+      label: Which link or sentence needs attention?
+      description: Describe what you saw and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Public evidence
+      description: Add the correct public destination or the steps to reproduce a display problem.
