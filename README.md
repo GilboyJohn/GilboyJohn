@@ -16,7 +16,7 @@ I organize [TEDxLanang Ave](https://tedxlanang.com/volunteers/) and work in vide
 <details>
 <summary>See the Openflix library</summary>
 
-<p align="center"><a href="https://github.com/GilboyJohn/Openflix"><img src="https://raw.githubusercontent.com/GilboyJohn/Openflix/main/docs/preview.jpg" width="800" alt="The Openflix home screen highlights Sage Valley above a row of illustrated sample movies."></a><br><sub>Choose a title from the sample library to open its details or start playback.</sub></p>
+<p align="center"><a href="https://github.com/GilboyJohn/Openflix"><img src="https://raw.githubusercontent.com/GilboyJohn/Openflix/main/docs/home-sintel.jpg" width="800" alt="Openflix Home features Sintel and a shelf of Blender films including Big Buck Bunny and Spring."></a><br><sub>Play Sintel or browse the other open films in this local library. <a href="https://github.com/GilboyJohn/Openflix/blob/main/tools/demo-stills/README.md">Film credits</a></sub></p>
 
 </details>
 
