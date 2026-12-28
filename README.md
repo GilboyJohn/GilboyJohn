@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I’m Gilbert!</h1>
+<h1 align="center">Hi, I’m Gilbert John Maskarino!</h1>
 
 <p align="center"><strong>I build tools for event crews and video editors in Davao City, Philippines.</strong></p>
 <p align="center"><a href="#video-tools">Video tools</a> · <a href="#community-projects">Community projects</a> · <a href="#pull-requests-ive-submitted">My contributions</a> · <a href="https://github.com/GilboyJohn/GilboyJohn/blob/main/CONTRIBUTING.md">Suggest a correction</a></p>
@@ -33,6 +33,8 @@ I organize [TEDxLanang Ave](https://tedxlanang.com/volunteers/) and work in vide
 - **Concat** · [Save a video frame with a shortcut](https://github.com/jub0t/Concat/pull/1166), [search across library descriptions](https://github.com/jub0t/Concat/pull/1168), and [close timeline gaps](https://github.com/jub0t/Concat/pull/1169).
 
 ## Community projects
+
+I maintain these four projects. Each demo uses fictional records.
 
 - [Ampon](https://github.com/GilboyJohn/adopt-ph) helps shelters follow dog adoption applications through placement.
 - [Daloy](https://github.com/GilboyJohn/blood-donor-network) helps teams coordinate blood drives and track requests by facility.
